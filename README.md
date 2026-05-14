@@ -23,6 +23,7 @@ A beginner-friendly MCP (Model Context Protocol) project built using:
 - sub
 - div
 - percentage
+- power
 - save_memory
 - get_memories
 
